@@ -6,10 +6,10 @@ Social NITE é uma rede social moderna, construída com foco em simplicidade, pe
 
 ## Objetivo do Projeto
 
-O objetivo principal do Social NITE é criar uma plataforma social **leve e moderna** para o networking da UNIJORGE, combinando as melhores práticas de desenvolvimento frontend e backend. Queremos fornecer aos usuários:
+O objetivo principal do Social NITE é criar uma plataforma social **leve e moderna** para o networking da UNIJORGE, combinando as melhores práticas de desenvolvimento frontend e backend. Fornecendo aos usuários:
 
 - Um feed dinâmico de postagens;
-- Criação fácil de postagens com mídia;
+- Criação fácil de postagens com mídia e acesso instántáneo;
 - Experiência interativa com perfis, grupos e eventos (em desenvolvimento);
 - Uma arquitetura escalável e preparada para integrações futuras.
 
