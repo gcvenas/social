@@ -63,6 +63,7 @@ O projeto é fullstack e utiliza as seguintes tecnologias:
 ## Como Rodar o Projeto
 
 ```
+npm install -g yarn
 yarn install
 yarn dev
 ```
