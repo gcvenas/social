@@ -1,0 +1,28 @@
+{
+  "name": "GroupMember",
+  "type": "object",
+  "properties": {
+    "group_id": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "user_name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "moderador",
+        "membro"
+      ],
+      "default": "membro"
+    }
+  },
+  "required": [
+    "group_id",
+    "user_email"
+  ]
+}

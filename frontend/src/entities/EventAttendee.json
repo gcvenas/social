@@ -1,0 +1,31 @@
+{
+  "name": "EventAttendee",
+  "type": "object",
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "description": "ID do evento"
+    },
+    "user_email": {
+      "type": "string",
+      "description": "Email do participante"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nome do participante"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "confirmado",
+        "talvez",
+        "não_vai"
+      ],
+      "default": "confirmado"
+    }
+  },
+  "required": [
+    "event_id",
+    "user_email"
+  ]
+}

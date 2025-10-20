@@ -1,0 +1,67 @@
+{
+  "name": "Event",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Título do evento"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descrição do evento"
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data e hora do evento"
+    },
+    "location": {
+      "type": "string",
+      "description": "Local do evento"
+    },
+    "coverImage": {
+      "type": "string",
+      "description": "Imagem de capa do evento"
+    },
+    "group_id": {
+      "type": "string",
+      "description": "ID do grupo que criou o evento"
+    },
+    "group_name": {
+      "type": "string",
+      "description": "Nome do grupo"
+    },
+    "organizer_name": {
+      "type": "string",
+      "description": "Nome do organizador"
+    },
+    "organizer_email": {
+      "type": "string",
+      "description": "Email do organizador"
+    },
+    "attendees_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Número de participantes"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "tecnologia",
+        "esportes",
+        "música",
+        "arte",
+        "negócios",
+        "educação",
+        "jogos",
+        "social",
+        "outro"
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "date",
+    "group_id"
+  ]
+}

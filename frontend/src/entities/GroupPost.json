@@ -1,0 +1,29 @@
+{
+  "name": "GroupPost",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "string"
+    },
+    "group_id": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "string"
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "author_avatar": {
+      "type": "string"
+    },
+    "likes_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "content",
+    "group_id"
+  ]
+}

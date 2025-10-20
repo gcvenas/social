@@ -1,0 +1,47 @@
+{
+  "name": "Group",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome do grupo"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descrição do grupo"
+    },
+    "coverImage": {
+      "type": "string",
+      "description": "Imagem de capa"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "tecnologia",
+        "esportes",
+        "música",
+        "arte",
+        "negócios",
+        "educação",
+        "jogos",
+        "outro"
+      ]
+    },
+    "privacy": {
+      "type": "string",
+      "enum": [
+        "publico",
+        "privado"
+      ],
+      "default": "publico"
+    },
+    "members_count": {
+      "type": "number",
+      "default": 1
+    }
+  },
+  "required": [
+    "name",
+    "category"
+  ]
+}

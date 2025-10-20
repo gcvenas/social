@@ -1,0 +1,16 @@
+{
+  "name": "socialnite",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"yarn workspace backend dev\" \"yarn workspace frontend dev\"",
+    "build": "yarn workspace backend build && yarn workspace frontend build",
+    "start": "yarn workspace backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

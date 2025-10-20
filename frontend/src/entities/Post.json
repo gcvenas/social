@@ -1,0 +1,33 @@
+{
+  "name": "Post",
+  "type": "object",
+  "properties": {
+    "caption": {
+      "type": "string",
+      "description": "Legenda da postagem"
+    },
+    "imageUrl": {
+      "type": "string",
+      "description": "URL da imagem (opcional)"
+    },
+    "videoUrl": {
+      "type": "string",
+      "description": "URL do vídeo (opcional)"
+    },
+    "likes_count": {
+      "type": "number",
+      "default": 0
+    },
+    "comments_count": {
+      "type": "number",
+      "default": 0
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "author_avatar": {
+      "type": "string"
+    }
+  },
+  "required": []
+}

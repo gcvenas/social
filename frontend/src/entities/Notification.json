@@ -1,0 +1,48 @@
+{
+  "name": "Notification",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email do usuário que recebe a notificação"
+    },
+    "actor_name": {
+      "type": "string",
+      "description": "Nome do usuário que realizou a ação"
+    },
+    "actor_avatar": {
+      "type": "string",
+      "description": "Avatar do usuário que realizou a ação"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "like",
+        "comment",
+        "follow",
+        "new_post",
+        "group_event"
+      ],
+      "description": "Tipo da notificação"
+    },
+    "content": {
+      "type": "string",
+      "description": "Texto da notificação"
+    },
+    "link": {
+      "type": "string",
+      "description": "Link para o conteúdo relevante"
+    },
+    "is_read": {
+      "type": "boolean",
+      "default": false,
+      "description": "Indica se a notificação foi lida"
+    }
+  },
+  "required": [
+    "user_email",
+    "actor_name",
+    "type",
+    "content"
+  ]
+}
