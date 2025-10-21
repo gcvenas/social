@@ -14,6 +14,12 @@ import {
 
 
 
+export default function Sidebar() {
+  const navigate = useNavigate();
+const novoPost = () => {
+  navigate("/novoPost")
+}
+  
 const menuItems = [
   { name: "Página Inicial", icon: <Home size={24} />, function: null  },
   { name: "Explorar", icon: <Compass size={24} />, function: null  },
@@ -21,12 +27,8 @@ const menuItems = [
   { name: "Mensagens", icon: <MessageCircle size={24} />, function: null  },
   { name: "Grupos", icon: <Users size={24} />, function: null  },
   { name: "Eventos", icon: <Calendar size={24} />, function: null  },
-  { name: "Criar", icon: <PlusCircle size={24} />, },
+  { name: "Criar", icon: <PlusCircle size={24} />, function: novoPost},
 ];
-
-export default function Sidebar() {
-  const navigate = useNavigate();
-
 
 
   return (
@@ -37,7 +39,7 @@ export default function Sidebar() {
           {menuItems.map((item) => (
             <button
               key={item.name}
-              onClick={() => navigate("/novoPost")}
+              onClick={() => item.function()}
               className="flex items-center space-x-4 w-full py-3 px-3 my-1 rounded-lg hover:bg-gray-200 text-black transition-colors duration-300"
             >
               {item.icon}
