@@ -23,16 +23,20 @@ export default function Feed() {
     <div className="min-h-screen flex text-gray-800">
       <Sidebar />
 
-      <section className="flex flex-1 justify-center mt-6">
-        <main className="grid w-full max-w-2xl space-y-6">
-          <Stories />
-          {posts.map((p) => (
-            <Post key={p.id} post={p} />
-          ))}
+      <section className="flex flex-1 w-full">
+        <main className="flex w-full justify-center">
+          <div className="flex">
+            <div className="flex flex-col">
+              <Stories />
+              {posts.map((p) => (
+                <Post key={p.id} post={p} />
+              ))}
+            </div>
+            <aside className="hidden xl:block w-80 ml-10">
+              <Suggestions />
+            </aside>
+          </div>
         </main>
-        <aside className="hidden xl:block w-80 ml-10">
-          <Suggestions />
-        </aside>
       </section>
     </div>
   );

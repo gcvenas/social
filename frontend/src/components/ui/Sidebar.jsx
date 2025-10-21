@@ -21,7 +21,7 @@ const menuItems = [
 
 export default function Sidebar() {
   return (
-    <div className="w-60 border-r border-gray-300 bg-white h-screen fixed flex flex-col px-3 pt-2 pb-4">
+    <div className="w-60 border-r border-gray-300 bg-white h-screen sticky top-0 flex flex-col px-3 pt-2 pb-4 ">
       <div className="text-2xl font-bold text-pink-600 py-6 px-3">Social</div>
       <div className="h-full">
         <nav className="space-y-1">

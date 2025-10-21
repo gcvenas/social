@@ -31,7 +31,7 @@ const sampleStories = [
 
 export default function Stories() {
   return (
-    <div className="flex gap-4 overflow-x-auto scrollbar-hide mb-8">
+    <div className="flex gap-4 overflow-x-auto scrollbar-hide mb-8 mt-6">
       {sampleStories.map((story) => (
         <div
           key={story.id}

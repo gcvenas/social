@@ -26,7 +26,7 @@ export default function Post({ post }) {
       {/* Imagem com proporção exata 4:5 (0.8) */}
       {post.image && (
         <div className="relative mt-3 overflow-hidden">
-          <div className="aspect-[4/5] bg-gray-100 w-full">
+          <div className="aspect-[4/5] max-w-[468px] bg-gray-100 w-full">
             <img
               src={post.image}
               alt=""
