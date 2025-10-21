@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import {
   Feed,
   NovoPost,
+  Signin,
   // Perfil,
   // Mensagens,
   // Notificacoes,
@@ -18,6 +19,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Feed />} />
         <Route path="/novoPost" element={<NovoPost />} />
+        <Route path="/signin" element={<Signin />} />
         {/* <Route path="/perfil/:id" element={<Perfil />} />
         <Route path="/mensagens" element={<Mensagens />} />
         <Route path="/notificacoes" element={<Notificacoes />} />

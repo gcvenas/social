@@ -6,5 +6,6 @@
 // export { default as Notificacoes } from "./Notificacoes";
 // export { default as Perfil } from "./Perfil";
 
+export { default as Signin } from "./Signin";
 export { default as NovoPost } from "./NovoPost";
 export { default as Feed } from "./Feed";
