@@ -1,16 +1,83 @@
-# React + Vite
+# Social NITE
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Social NITE é uma rede social moderna, construída com foco em simplicidade, performance e experiência do usuário. Este projeto permite que usuários criem postagens de texto, imagem ou vídeo, interajam com outros usuários e explorem conteúdo de forma intuitiva e agradável.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Objetivo do Projeto
 
-## React Compiler
+O objetivo principal do Social NITE é criar uma plataforma social **leve e moderna** para o networking da UNIJORGE, combinando as melhores práticas de desenvolvimento frontend e backend. Fornecendo aos usuários:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Um feed dinâmico de postagens;
+- Criação fácil de postagens com mídia e acesso instántáneo;
+- Experiência interativa com perfis, grupos e eventos (em desenvolvimento);
+- Uma arquitetura escalável e preparada para integrações futuras.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologias Utilizadas
+
+O projeto é fullstack e utiliza as seguintes tecnologias:
+
+### Frontend
+- **React + TailwindCSS** com **Vite**
+
+### Backend
+- **Node.js + Express**
+- **Prisma ORM** com **MariaDB**
+
+### Ferramentas e Integrações
+- Axios para chamadas HTTP
+- Sistema de upload de arquivos (imagem/vídeo)
+- Preparado para Docker e Kubernetes (futuramente)
+
+---
+
+## Funcionalidades Atuais
+
+- Cadastro e autenticação de usuários (mock ou JWT)
+- Feed de postagens em tempo real
+- Criação de postagens com:
+  - Texto
+  - Imagem
+  - Vídeo
+- Pré-visualização de mídia antes de publicar
+- Barra de progresso de upload
+- Navegação básica entre páginas: Feed e Novo Post
+
+---
+
+## Funcionalidades Futuras
+
+- Perfis de usuário detalhados
+- Sistema de curtidas e comentários
+- Grupos e eventos
+- Notificações em tempo real
+- Sistema de mensagens privadas
+- Integração com APIs externas para enriquecimento de conteúdo
+- Otimização de performance e SEO
+- Deploy completo em Docker/Kubernetes
+
+---
+
+## Como Rodar o Projeto
+
+```
+npm install -g yarn
+yarn install
+yarn dev
+```
+
+### Para Rodar o Frontend Separadamente
+
+```
+yarn install
+yarn workspace frontend dev
+```
+
+### Para Rodar o Backend Separadamente
+
+```
+yarn install
+yarn workspace backend dev
+```

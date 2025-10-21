@@ -17,7 +17,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Feed />} />
-        <Route path="/novo" element={<NovoPost />} />
+        <Route path="/novoPost" element={<NovoPost />} />
         {/* <Route path="/perfil/:id" element={<Perfil />} />
         <Route path="/mensagens" element={<Mensagens />} />
         <Route path="/notificacoes" element={<Notificacoes />} />

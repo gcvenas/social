@@ -68,7 +68,6 @@ export default function NovoPost() {
       if (!caption.trim() && !file) {
         throw new Error("Adicione texto ou mídia à postagem");
       }
-
       let fileUrl = null;
       if (file) {
         setUploadProgress(20);
