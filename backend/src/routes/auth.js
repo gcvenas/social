@@ -1,6 +1,6 @@
 // backend/src/routes/auth.js
 import express from "express";
-import { me } from "../controllers/authController.js";
+import { me } from "../controllers/auth.Controller.js";
 
 const router = express.Router();
 

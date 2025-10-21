@@ -1,5 +1,5 @@
 import express from "express";
-import { listPosts, createPost } from "../controllers/postController.js";
+import { listPosts, createPost } from "../controllers/post.Controller.js";
 
 const router = express.Router();
 

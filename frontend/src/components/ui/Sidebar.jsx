@@ -1,4 +1,7 @@
 import React from "react";
+import { Navigate, useNavigate } from "react-router-dom";
+
+
 import {
   Home,
   Compass,
@@ -9,17 +12,23 @@ import {
   PlusCircle,
 } from "lucide-react";
 
+
+
 const menuItems = [
-  { name: "Página Inicial", icon: <Home size={24} /> },
-  { name: "Explorar", icon: <Compass size={24} /> },
-  { name: "Notificações", icon: <Bell size={24} /> },
-  { name: "Mensagens", icon: <MessageCircle size={24} /> },
-  { name: "Grupos", icon: <Users size={24} /> },
-  { name: "Eventos", icon: <Calendar size={24} /> },
-  { name: "Criar", icon: <PlusCircle size={24} /> },
+  { name: "Página Inicial", icon: <Home size={24} />, function: null  },
+  { name: "Explorar", icon: <Compass size={24} />, function: null  },
+  { name: "Notificações", icon: <Bell size={24} />, function: null  },
+  { name: "Mensagens", icon: <MessageCircle size={24} />, function: null  },
+  { name: "Grupos", icon: <Users size={24} />, function: null  },
+  { name: "Eventos", icon: <Calendar size={24} />, function: null  },
+  { name: "Criar", icon: <PlusCircle size={24} />, },
 ];
 
 export default function Sidebar() {
+  const navigate = useNavigate();
+
+
+
   return (
     <div className="w-60 border-r border-gray-300 bg-white h-screen fixed flex flex-col px-3 pt-2 pb-4">
       <div className="text-2xl font-bold text-pink-600 py-6 px-3">Social</div>
@@ -28,6 +37,7 @@ export default function Sidebar() {
           {menuItems.map((item) => (
             <button
               key={item.name}
+              onClick={() => navigate("/novoPost")}
               className="flex items-center space-x-4 w-full py-3 px-3 my-1 rounded-lg hover:bg-gray-200 text-black transition-colors duration-300"
             >
               {item.icon}
