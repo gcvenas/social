@@ -22,11 +22,11 @@ const redirect = (route = "") => {
   
 const menuItems = [
   { name: "Página Inicial", icon: <Home size={24} />, route: "/"  },
-  { name: "Explorar", icon: <Compass size={24} />, route: null  },
-  { name: "Notificações", icon: <Bell size={24} />, route: null  },
-  { name: "Mensagens", icon: <MessageCircle size={24} />, route: null  },
-  { name: "Grupos", icon: <Users size={24} />, route: null  },
-  { name: "Eventos", icon: <Calendar size={24} />, route: null  },
+  { name: "Explorar", icon: <Compass size={24} />, route: "/explorar"  },
+  { name: "Notificações", icon: <Bell size={24} />, route: "/notificacoes"  },
+  { name: "Mensagens", icon: <MessageCircle size={24} />, route: "/mensagens"  },
+  { name: "Grupos", icon: <Users size={24} />, route: "/grupos"  },
+  { name: "Eventos", icon: <Calendar size={24} />, route: "/eventos"  },
   { name: "Criar", icon: <PlusCircle size={24} />, route: "/novoPost"},
 ];
 
