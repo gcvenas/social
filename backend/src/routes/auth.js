@@ -1,9 +1,10 @@
-// backend/src/routes/auth.js
 import express from "express";
-import { me } from "../controllers/authController.js";
+import { signup, signin, signout } from "../controllers/authController.js";
 
 const router = express.Router();
 
-router.get("/me", me);
+router.get("/signup", signup);
+router.get("/signin", signin);
+router.get("/signout", signout);
 
 export default router;
