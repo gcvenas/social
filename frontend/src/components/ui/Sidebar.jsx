@@ -16,18 +16,18 @@ import {
 
 export default function Sidebar() {
   const navigate = useNavigate();
-const novoPost = () => {
-  navigate("/novoPost")
+const redirect = (route = "") => {
+  navigate(route)
 }
   
 const menuItems = [
-  { name: "Página Inicial", icon: <Home size={24} />, function: null  },
-  { name: "Explorar", icon: <Compass size={24} />, function: null  },
-  { name: "Notificações", icon: <Bell size={24} />, function: null  },
-  { name: "Mensagens", icon: <MessageCircle size={24} />, function: null  },
-  { name: "Grupos", icon: <Users size={24} />, function: null  },
-  { name: "Eventos", icon: <Calendar size={24} />, function: null  },
-  { name: "Criar", icon: <PlusCircle size={24} />, function: novoPost},
+  { name: "Página Inicial", icon: <Home size={24} />, route: "/"  },
+  { name: "Explorar", icon: <Compass size={24} />, route: null  },
+  { name: "Notificações", icon: <Bell size={24} />, route: null  },
+  { name: "Mensagens", icon: <MessageCircle size={24} />, route: null  },
+  { name: "Grupos", icon: <Users size={24} />, route: null  },
+  { name: "Eventos", icon: <Calendar size={24} />, route: null  },
+  { name: "Criar", icon: <PlusCircle size={24} />, route: "/novoPost"},
 ];
 
 
@@ -39,7 +39,7 @@ const menuItems = [
           {menuItems.map((item) => (
             <button
               key={item.name}
-              onClick={() => item.function()}
+              onClick={() => redirect(item.route)}
               className="flex items-center space-x-4 w-full py-3 px-3 my-1 rounded-lg hover:bg-gray-200 text-black transition-colors duration-300"
             >
               {item.icon}
